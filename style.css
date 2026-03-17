@@ -1,0 +1,140 @@
+/* html{
+    box-sizing: border-box;
+}
+
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    background: whitesmoke;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    font-size: 1.5rem;
+}
+
+#text-container{
+    width: 800px;
+    height: auto;
+    margin: 20px auto;
+    line-height: 2rem;
+    white-space: nowrap;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: none;
+}
+
+#timer{
+    margin: 10px;
+    font-size: 1.3rem;
+}
+
+button{
+    padding: 10px;
+    width: 150px;
+    background: rgb(43,43,43);
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+
+button:hover{
+    filter: brightness(1.2);
+}
+span{
+    min-width: 40px;
+}
+
+.correct{
+    color: green;
+}
+
+.erroe{
+    color: red;
+
+} */
+
+
+html {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#text-container {
+    width: 800px;
+    height: 60px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    overflow: hidden; /* Keeps the text on one line */
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-size: 1.5rem;
+    white-space: nowrap; 
+}
+
+/* Crucial for spaces and colors */
+span {
+    min-width: 0.6em;
+    display: inline-block;
+    white-space: pre; 
+    color: #444;
+}
+
+.correct {
+    color: #2ecc71; /* Nice Green */
+}
+
+.error {
+    color: #e74c3c; /* Nice Red */
+    background: #fadbd8;
+}
+
+#timer {
+    margin: 10px;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#final-score {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+button {
+    padding: 12px 24px;
+    background: #2b2b2b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1.1rem;
+}
+
+button:hover {
+    background: #444;
+}
